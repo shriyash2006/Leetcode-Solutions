@@ -77,6 +77,7 @@ javac Solution.java
 |  |
 | ------- |
 | [0072-edit-distance](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0072-edit-distance) |
+| [0151-reverse-words-in-a-string](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0151-reverse-words-in-a-string) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -90,6 +91,7 @@ javac Solution.java
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0011-container-with-most-water) |
+| [0151-reverse-words-in-a-string](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0151-reverse-words-in-a-string) |
 ## Greedy
 |  |
 | ------- |
