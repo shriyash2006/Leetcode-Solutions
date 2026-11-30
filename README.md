@@ -82,11 +82,13 @@ javac Solution.java
 |  |
 | ------- |
 | [0072-edit-distance](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0072-edit-distance) |
+| [0152-maximum-product-subarray](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0152-maximum-product-subarray) |
 ## Array
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0011-container-with-most-water) |
 | [0074-search-a-2d-matrix](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0074-search-a-2d-matrix) |
+| [0152-maximum-product-subarray](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0152-maximum-product-subarray) |
 ## Two Pointers
 |  |
 | ------- |
