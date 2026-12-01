@@ -93,6 +93,7 @@ javac Solution.java
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0011-container-with-most-water) |
+| [0141-linked-list-cycle](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0141-linked-list-cycle) |
 | [0151-reverse-words-in-a-string](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0151-reverse-words-in-a-string) |
 ## Greedy
 |  |
@@ -114,4 +115,16 @@ javac Solution.java
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0074-search-a-2d-matrix) |
+## Hash Table
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0141-linked-list-cycle) |
+## Linked List
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0141-linked-list-cycle) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0141-linked-list-cycle) |
 <!---LeetCode Topics End-->
