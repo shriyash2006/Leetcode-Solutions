@@ -76,6 +76,7 @@ javac Solution.java
 ## String
 |  |
 | ------- |
+| [0071-simplify-path](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0071-simplify-path) |
 | [0072-edit-distance](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0072-edit-distance) |
 | [0151-reverse-words-in-a-string](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0151-reverse-words-in-a-string) |
 ## Dynamic Programming
@@ -127,4 +128,8 @@ javac Solution.java
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0141-linked-list-cycle) |
+## Stack
+|  |
+| ------- |
+| [0071-simplify-path](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0071-simplify-path) |
 <!---LeetCode Topics End-->
