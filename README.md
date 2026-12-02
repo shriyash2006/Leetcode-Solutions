@@ -18,7 +18,7 @@
 
 | Total Solved | Easy 🟢 | Medium 🟡 | Hard 🔴 | Last Sync |
 |:---:|:---:|:---:|:---:|:---:|
-| **14** | **3** | **8** | **3** | Sat, 28 Nov 2026 13:04:23 GMT |
+| **15** | **3** | **9** | **3** | Wed, 02 Dec 2026 11:29:16 GMT |
 
 ### 📑 Solved Problems Index
 
@@ -30,6 +30,7 @@
 | 25 | [Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | Hard | java | [Code](25.%20Reverse%20Nodes%20in%20k-Group/Solution.java) |
 | 43 | [Multiply Strings](https://leetcode.com/problems/multiply-strings/) | Medium | java | [Code](43.%20Multiply%20Strings/Solution.java) |
 | 52 | [N-Queens II](https://leetcode.com/problems/n-queens-ii/) | Hard | java | [Code](52.%20N-Queens%20II/Solution.java) |
+| 71 | [Simplify Path](https://leetcode.com/problems/simplify-path/) | Medium | java | [Code](71.%20Simplify%20Path/Solution.java) |
 | 72 | [Edit Distance](https://leetcode.com/problems/edit-distance/) | Medium | java | [Code](72.%20Edit%20Distance/Solution.java) |
 | 74 | [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) | Medium | java | [Code](74.%20Search%20a%202D%20Matrix/Solution.java) |
 | 126 | [Word Ladder II](https://leetcode.com/problems/word-ladder-ii/) | Hard | java | [Code](126.%20Word%20Ladder%20II/Solution.java) |
