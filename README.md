@@ -96,6 +96,7 @@ javac Solution.java
 | ------- |
 | [0011-container-with-most-water](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0011-container-with-most-water) |
 | [0141-linked-list-cycle](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0141-linked-list-cycle) |
+| [0143-reorder-list](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0143-reorder-list) |
 | [0151-reverse-words-in-a-string](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0151-reverse-words-in-a-string) |
 ## Greedy
 |  |
@@ -125,6 +126,7 @@ javac Solution.java
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0141-linked-list-cycle) |
+| [0143-reorder-list](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0143-reorder-list) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -133,4 +135,9 @@ javac Solution.java
 |  |
 | ------- |
 | [0071-simplify-path](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0071-simplify-path) |
+| [0143-reorder-list](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0143-reorder-list) |
+## Recursion
+|  |
+| ------- |
+| [0143-reorder-list](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0143-reorder-list) |
 <!---LeetCode Topics End-->
