@@ -79,11 +79,13 @@ javac Solution.java
 | ------- |
 | [0071-simplify-path](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0071-simplify-path) |
 | [0072-edit-distance](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0072-edit-distance) |
+| [0131-palindrome-partitioning](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0131-palindrome-partitioning) |
 | [0151-reverse-words-in-a-string](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0151-reverse-words-in-a-string) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0072-edit-distance](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0072-edit-distance) |
+| [0131-palindrome-partitioning](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0131-palindrome-partitioning) |
 | [0152-maximum-product-subarray](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0152-maximum-product-subarray) |
 ## Array
 |  |
@@ -106,6 +108,7 @@ javac Solution.java
 |  |
 | ------- |
 | [0052-n-queens-ii](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0052-n-queens-ii) |
+| [0131-palindrome-partitioning](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0131-palindrome-partitioning) |
 ## Algorithm X
 |  |
 | ------- |
