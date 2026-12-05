@@ -18,7 +18,7 @@
 
 | Total Solved | Easy 🟢 | Medium 🟡 | Hard 🔴 | Last Sync |
 |:---:|:---:|:---:|:---:|:---:|
-| **15** | **3** | **9** | **3** | Wed, 02 Dec 2026 11:29:16 GMT |
+| **19** | **4** | **12** | **3** | Sat, 05 Dec 2026 18:04:57 GMT |
 
 ### 📑 Solved Problems Index
 
@@ -34,6 +34,10 @@
 | 72 | [Edit Distance](https://leetcode.com/problems/edit-distance/) | Medium | java | [Code](72.%20Edit%20Distance/Solution.java) |
 | 74 | [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) | Medium | java | [Code](74.%20Search%20a%202D%20Matrix/Solution.java) |
 | 126 | [Word Ladder II](https://leetcode.com/problems/word-ladder-ii/) | Hard | java | [Code](126.%20Word%20Ladder%20II/Solution.java) |
+| 131 | [Palindrome Partitioning](https://leetcode.com/problems/palindrome-partitioning/) | Medium | java | [Code](131.%20Palindrome%20Partitioning/Solution.java) |
+| 141 | [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) | Easy | java | [Code](141.%20Linked%20List%20Cycle/Solution.java) |
+| 151 | [Reverse Words in a String](https://leetcode.com/problems/reverse-words-in-a-string/) | Medium | java | [Code](151.%20Reverse%20Words%20in%20a%20String/Solution.java) |
+| 152 | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) | Medium | java | [Code](152.%20Maximum%20Product%20Subarray/Solution.java) |
 | 189 | [Rotate Array](https://leetcode.com/problems/rotate-array/) | Medium | java | [Code](189.%20Rotate%20Array/Solution.java) |
 | 190 | [Reverse Bits](https://leetcode.com/problems/reverse-bits/) | Easy | java | [Code](190.%20Reverse%20Bits/Solution.java) |
 | 191 | [Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) | Easy | java | [Code](191.%20Number%20of%201%20Bits/Solution.java) |
