@@ -85,6 +85,7 @@ javac Solution.java
 | [0072-edit-distance](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0072-edit-distance) |
 | [0131-palindrome-partitioning](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0131-palindrome-partitioning) |
 | [0151-reverse-words-in-a-string](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0151-reverse-words-in-a-string) |
+| [0168-excel-sheet-column-title](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0168-excel-sheet-column-title) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -147,4 +148,8 @@ javac Solution.java
 |  |
 | ------- |
 | [0143-reorder-list](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0143-reorder-list) |
+## Math
+|  |
+| ------- |
+| [0168-excel-sheet-column-title](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0168-excel-sheet-column-title) |
 <!---LeetCode Topics End-->
