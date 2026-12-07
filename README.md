@@ -152,4 +152,8 @@ javac Solution.java
 |  |
 | ------- |
 | [0168-excel-sheet-column-title](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0168-excel-sheet-column-title) |
+## Database
+|  |
+| ------- |
+| [0196-delete-duplicate-emails](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0196-delete-duplicate-emails) |
 <!---LeetCode Topics End-->
