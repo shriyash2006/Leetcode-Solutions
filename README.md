@@ -83,6 +83,7 @@ javac Solution.java
 | ------- |
 | [0071-simplify-path](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0071-simplify-path) |
 | [0072-edit-distance](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0072-edit-distance) |
+| [0127-word-ladder](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0127-word-ladder) |
 | [0131-palindrome-partitioning](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0131-palindrome-partitioning) |
 | [0151-reverse-words-in-a-string](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0168-excel-sheet-column-title](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0168-excel-sheet-column-title) |
@@ -137,6 +138,7 @@ javac Solution.java
 ## Hash Table
 |  |
 | ------- |
+| [0127-word-ladder](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0127-word-ladder) |
 | [0141-linked-list-cycle](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0141-linked-list-cycle) |
 ## Linked List
 |  |
@@ -180,4 +182,12 @@ javac Solution.java
 |  |
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0124-binary-tree-maximum-path-sum) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0127-word-ladder](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0127-word-ladder) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0127-word-ladder](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
