@@ -171,16 +171,19 @@ javac Solution.java
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0129-sum-root-to-leaf-numbers) |
+| [0226-invert-binary-tree](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0226-invert-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0129-sum-root-to-leaf-numbers) |
+| [0226-invert-binary-tree](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0226-invert-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0129-sum-root-to-leaf-numbers) |
+| [0226-invert-binary-tree](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0226-invert-binary-tree) |
 ## DP on Trees
 |  |
 | ------- |
@@ -189,6 +192,7 @@ javac Solution.java
 |  |
 | ------- |
 | [0127-word-ladder](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0127-word-ladder) |
+| [0226-invert-binary-tree](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0226-invert-binary-tree) |
 ## Bidirectional Search
 |  |
 | ------- |
