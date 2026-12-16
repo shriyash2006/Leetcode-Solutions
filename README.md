@@ -99,6 +99,7 @@ javac Solution.java
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0011-container-with-most-water) |
 | [0039-combination-sum](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0039-combination-sum) |
 | [0074-search-a-2d-matrix](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0074-search-a-2d-matrix) |
@@ -138,6 +139,7 @@ javac Solution.java
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0001-two-sum) |
 | [0127-word-ladder](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0127-word-ladder) |
 | [0141-linked-list-cycle](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0141-linked-list-cycle) |
 ## Linked List
