@@ -96,6 +96,7 @@ javac Solution.java
 | [0124-binary-tree-maximum-path-sum](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0131-palindrome-partitioning](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0131-palindrome-partitioning) |
 | [0152-maximum-product-subarray](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0152-maximum-product-subarray) |
+| [0221-maximal-square](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0221-maximal-square) |
 ## Array
 |  |
 | ------- |
@@ -106,6 +107,7 @@ javac Solution.java
 | [0118-pascals-triangle](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0118-pascals-triangle) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0152-maximum-product-subarray](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0152-maximum-product-subarray) |
+| [0221-maximal-square](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0221-maximal-square) |
 ## Two Pointers
 |  |
 | ------- |
@@ -136,6 +138,7 @@ javac Solution.java
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0074-search-a-2d-matrix) |
+| [0221-maximal-square](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0221-maximal-square) |
 ## Hash Table
 |  |
 | ------- |
