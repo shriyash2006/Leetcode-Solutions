@@ -87,6 +87,7 @@ javac Solution.java
 | [0131-palindrome-partitioning](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0131-palindrome-partitioning) |
 | [0151-reverse-words-in-a-string](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0168-excel-sheet-column-title](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0168-excel-sheet-column-title) |
+| [0241-different-ways-to-add-parentheses](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0241-different-ways-to-add-parentheses) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -97,6 +98,7 @@ javac Solution.java
 | [0131-palindrome-partitioning](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0131-palindrome-partitioning) |
 | [0152-maximum-product-subarray](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0152-maximum-product-subarray) |
 | [0221-maximal-square](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0221-maximal-square) |
+| [0241-different-ways-to-add-parentheses](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0241-different-ways-to-add-parentheses) |
 ## Array
 |  |
 | ------- |
@@ -163,10 +165,12 @@ javac Solution.java
 |  |
 | ------- |
 | [0143-reorder-list](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0143-reorder-list) |
+| [0241-different-ways-to-add-parentheses](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0241-different-ways-to-add-parentheses) |
 ## Math
 |  |
 | ------- |
 | [0168-excel-sheet-column-title](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0168-excel-sheet-column-title) |
+| [0241-different-ways-to-add-parentheses](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0241-different-ways-to-add-parentheses) |
 ## Database
 |  |
 | ------- |
@@ -202,4 +206,12 @@ javac Solution.java
 |  |
 | ------- |
 | [0127-word-ladder](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0127-word-ladder) |
+## Memoization
+|  |
+| ------- |
+| [0241-different-ways-to-add-parentheses](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0241-different-ways-to-add-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0241-different-ways-to-add-parentheses](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0241-different-ways-to-add-parentheses) |
 <!---LeetCode Topics End-->
