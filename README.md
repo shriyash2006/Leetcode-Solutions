@@ -99,6 +99,7 @@ javac Solution.java
 | [0152-maximum-product-subarray](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0152-maximum-product-subarray) |
 | [0221-maximal-square](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0221-maximal-square) |
 | [0241-different-ways-to-add-parentheses](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0241-different-ways-to-add-parentheses) |
+| [0264-ugly-number-ii](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0264-ugly-number-ii) |
 ## Array
 |  |
 | ------- |
@@ -147,6 +148,7 @@ javac Solution.java
 | [0001-two-sum](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0001-two-sum) |
 | [0127-word-ladder](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0127-word-ladder) |
 | [0141-linked-list-cycle](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0141-linked-list-cycle) |
+| [0264-ugly-number-ii](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0264-ugly-number-ii) |
 ## Linked List
 |  |
 | ------- |
@@ -171,6 +173,7 @@ javac Solution.java
 | ------- |
 | [0168-excel-sheet-column-title](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0168-excel-sheet-column-title) |
 | [0241-different-ways-to-add-parentheses](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0241-different-ways-to-add-parentheses) |
+| [0264-ugly-number-ii](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0264-ugly-number-ii) |
 ## Database
 |  |
 | ------- |
@@ -214,4 +217,8 @@ javac Solution.java
 |  |
 | ------- |
 | [0241-different-ways-to-add-parentheses](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0241-different-ways-to-add-parentheses) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0264-ugly-number-ii](https://github.com/shriyash2006/Leetcode-Solutions/tree/master/0264-ugly-number-ii) |
 <!---LeetCode Topics End-->
